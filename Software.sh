@@ -44,7 +44,8 @@ echo "Instalado Software Multimedia"
 sudo pacman -S --noconfirm mpv loupe decibels gpu-screen-recorder flameshot
 ge
 echo "Instalando Software de Desarrollo"
-sudo pacman -S --noconfirm code python python-pip tk
+sudo pacman -S --noconfirm python python-pip tk
+curl -f https://zed.dev/install.sh | sh
 
 echo "Instalando Software de Oficina"
 sudo pacman -S --noconfirm onlyoffice 
