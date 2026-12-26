@@ -43,6 +43,7 @@ flatpak install --user https://viceverse-cz.github.io/Serein/flatpak/serein.flat
 
 echo "Instalado Software Multimedia"
 sudo pacman -S --noconfirm mpv loupe decibels gpu-screen-recorder flameshot
+flatpak install flatpark app.concat.editor
 
 echo "Instalando Software de Desarrollo"
 sudo pacman -S --noconfirm python python-pip tk
