@@ -35,14 +35,15 @@ echo "¡Listo! El repositorio de Chaotic-AUR ha sido configurado correctamente."
 
 echo "Instalando dependencias necesarias"
 sudo pacman -S --noconfirm git nano nvim base-devel pipewire alsa-utils kitty fastfetch \
- starship curl flatpak gnome-disk-utility networkmanager bluez file-roller fuse
+ starship curl flatpak gnome-disk-utility networkmanager bluez file-roller fuse resources
 
 echo "Instalando Software de Internet"
-sudo pacman -S --noconfirm zen-browser-bin discord localsend
+sudo pacman -S --noconfirm zen-browser-bin  localsend
+flatpak install --user https://viceverse-cz.github.io/Serein/flatpak/serein.flatpakref
 
 echo "Instalado Software Multimedia"
 sudo pacman -S --noconfirm mpv loupe decibels gpu-screen-recorder flameshot
-ge
+
 echo "Instalando Software de Desarrollo"
 sudo pacman -S --noconfirm python python-pip tk
 curl -f https://zed.dev/install.sh | sh
