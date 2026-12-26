@@ -42,11 +42,11 @@ sudo pacman -S --noconfirm zen-browser-bin  localsend
 flatpak install --user https://viceverse-cz.github.io/Serein/flatpak/serein.flatpakref
 
 echo "Instalado Software Multimedia"
-sudo pacman -S --noconfirm mpv loupe decibels gpu-screen-recorder flameshot
+sudo pacman -S --noconfirm mpv loupe decibels gpu-screen-recorder flameshot inkscape
 flatpak install flatpark app.concat.editor
 
 echo "Instalando Software de Desarrollo"
-sudo pacman -S --noconfirm python python-pip tk
+sudo pacman -S --noconfirm python python-pip tk gnome-text-editor
 curl -f https://zed.dev/install.sh | sh
 
 echo "Instalando Software de Oficina"
