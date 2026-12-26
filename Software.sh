@@ -35,7 +35,9 @@ echo "¡Listo! El repositorio de Chaotic-AUR ha sido configurado correctamente."
 
 echo "Instalando dependencias necesarias"
 sudo pacman -S --noconfirm git nano nvim base-devel pipewire alsa-utils kitty fastfetch \
- starship curl flatpak gnome-disk-utility networkmanager bluez file-roller fuse resources
+ starship curl flatpak gnome-disk-utility networkmanager bluez file-roller fuse resources xdg-user-dirs
+
+xdg-user-dirs-update --force
 
 echo "Instalando Software de Internet"
 sudo pacman -S --noconfirm zen-browser-bin  localsend
